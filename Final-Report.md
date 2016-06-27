@@ -18,3 +18,11 @@ Even though the mistake was so obvious and clear it still took me time to realiz
 https://github.com/CCA-Robotics-Summer-2016/lesachola/blob/master/LED%20Test%20attempt%202
 
 so not that i had achieved that i was finally able to combine the mic with my servo in order to move forward with what i actually want my robot to do. 
+
+Now that it was time to combine my mic code with my codes from previous classes i felt that it would be best to just combine it with the code i did at the very start, which was the motor code that had the H-bridge included. I thought this would be an easy task seen as I already had the codes i needed but I realized that i needed to include const int's for the mic in the global part of the code. after doing this is would be able to replace things easily without rewriting things. *see code below
+
+https://github.com/CCA-Robotics-Summer-2016/lesachola/blob/master/final%20code%20for%20robot
+
+I did encounter a few problems. the first being that i had a serial print for every function that i needed my robot to do, therefore when i opened up the serial monitor all i was seeing was everything that i had in my code. Once i realized this i removed them so that i would be able to just see the serial readings for my sensor value, but i still could not. After speaking to Micheal, he pointed out that my sensor value was actually a const int and therefore the only reading i would too would be 0, this was due to the fact that when something is a const int in the global it is basically telling the robot not to change the value. By removing the 'const' part and just having the 'int' i was able to successfully see the sensor readings.
+
+To conclude, I was hopeful that my robot would be successful in hearing loud noises and stopping but unfortunately it did not. although this happened i was still proud of the fact that i was able to learn a new code and 
